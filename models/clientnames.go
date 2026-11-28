@@ -28,6 +28,7 @@ var (
 	Reosc        ClientName = "reosc"
 	EthereumJS   ClientName = "ethereum-js"
 	NimbusEth1   ClientName = "nimbus-eth1"
+	Xone         ClientName = "xone"
 
 	// avail OSs
 	LinuxOS   ClientOS = "linux"
@@ -60,6 +61,7 @@ var ValidClientNames = map[ClientName][]string{
 	Parity:       {"parity"},
 	EthereumJS:   {"ethereum-js"},
 	NimbusEth1:   {"nimbus", "nim"},
+	Xone:         {"xoners", "xone"},
 }
 
 var ValidOSs = map[ClientOS][]string{
